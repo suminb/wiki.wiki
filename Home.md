@@ -6,6 +6,12 @@ Let's see how far we can go with this...
 Knowledge Base
 --------------
 
+### Docker
+
+Run a shell in an interactive mode.
+
+    docker exec -it $(container) /bin/bash
+
 ### Git
 
 Overwrite author/committer name/email for all changesets.

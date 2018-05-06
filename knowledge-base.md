@@ -19,3 +19,17 @@ GIT_COMMITTER_NAME='Committer Name'; GIT_COMMITTER_EMAIL='committer@gmail.com';"
 ## Vim
 
 ![vim-shortcuts](https://user-images.githubusercontent.com/136119/38878309-9b89c1ec-429b-11e8-985f-08003a3a5477.png)
+
+## GitLab
+
+```
+docker run --detach \
+    --hostname localhost \
+    --publish 8443:443 --publish 8080:80 --publish 2222:22 \
+    --name gitlab \
+    --restart always \
+    --volume $HOME/gitlab/config:/etc/gitlab \
+    --volume $HOME/gitlab/logs:/var/log/gitlab \
+    --volume $HOME/gitlab/data:/var/opt/gitlab \
+    gitlab/gitlab-ee:latest
+```

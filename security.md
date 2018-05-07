@@ -2,6 +2,10 @@
 
 ## DNS Over HTTPS
 
+### Rationale
+
+http://www.zdnet.co.kr/news/news_view.asp?artice_id=20180504183255
+
 ### Mac OS X
 
 > Here's how to use it with DNS-over-HTTPS on OS X / MacOS:

@@ -19,3 +19,23 @@ https://news.ycombinator.com/item?id=16729705
 ### Firefox
 
 https://www.ghacks.net/2018/04/02/configure-dns-over-https-in-firefox/
+
+### Windows
+
+https://simplednscrypt.org
+
+### iOS
+
+https://itunes.apple.com/us/app/dnscloak-dnscrypt-doh-client/id1330471557?mt=8
+
+### Android
+
+https://play.google.com/store/apps/details?id=app.intra
+
+### Other
+
+https://github.com/jedisct1/dnscrypt-proxy
+
+### Test
+
+https://dnsleaktest.com

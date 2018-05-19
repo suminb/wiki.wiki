@@ -42,3 +42,25 @@ If this container fails to start due to permission problems try to fix it by exe
 If GitLab is running within a Docker container, a backup can be generated as follows:
 
     docker exec -t gitlab gitlab-rake gitlab:backup:create
+
+Then the backup file will be placed under `gitlab/data/backups` directory. For example,
+
+    gitlab/data/backups/1526745693_2018_05_19_10.6.4-ee_gitlab_backup.tar
+
+Copy this file to the target host, and place it under `gitlab/data/backups`. Note that the target host is expected to have the exactly identical version of GitLab installed.
+
+Stop the processes that are connected to the database. Leave the rest of GitLab running:
+
+    docker exec -t gitlab gitlab-ctl stop unicorn
+    docker exec -t gitlab gitlab-ctl stop sidekiq
+    # verify
+    docker exec -t gitlab gitlab-ctl status
+
+Once GitLab is stopped, the backup can be restored:
+
+    docker exec -t gitlab gitlab-rake gitlab:backup:restore BACKUP=1526745693_2018_05_19_10.6.4-ee
+
+The final step is to restart and check:
+
+    docker exec -t gitlab gitlab-ctl restart
+    docker exec -t gitlab gitlab-rake gitlab:check SANITIZE=true

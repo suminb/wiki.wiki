@@ -22,6 +22,8 @@ GIT_COMMITTER_NAME='Committer Name'; GIT_COMMITTER_EMAIL='committer@gmail.com';"
 
 ## GitLab
 
+### Run
+
 ```
 docker run --detach \
     --hostname localhost \
@@ -34,10 +36,20 @@ docker run --detach \
     gitlab/gitlab-ee:latest
 ```
 
+### Troubleshootings
+
 If this container fails to start due to permission problems try to fix it by executing:
 
     docker exec -it gitlab update-permissions
     docker restart gitlab
+
+### Backup (Docker-specific)
+
+A full documentation can be found on: https://docs.gitlab.com/ee/raketasks/backup_restore.html
+
+The `gitlab` directory can be archived to be transferred to another host, and it should be able to run GitLab on the directory, assuming the new host is running the exactly identical version of GitLab.
+
+### Backup (general solution)
 
 If GitLab is running within a Docker container, a backup can be generated as follows:
 

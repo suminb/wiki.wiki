@@ -33,3 +33,12 @@ docker run --detach \
     --volume $HOME/gitlab/data:/var/opt/gitlab \
     gitlab/gitlab-ee:latest
 ```
+
+If this container fails to start due to permission problems try to fix it by executing:
+
+    docker exec -it gitlab update-permissions
+    docker restart gitlab
+
+If GitLab is running within a Docker container, a backup can be generated as follows:
+
+    docker exec -t gitlab gitlab-rake gitlab:backup:create

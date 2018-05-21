@@ -79,4 +79,4 @@ The final step is to restart and check:
 
 ## Other
 
-- [HTML/CSS Gradient Background](knowledge-base/gradient-background)
+- [HTML/CSS Gradient Background](knowledge-base-gradient-background)

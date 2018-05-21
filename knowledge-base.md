@@ -76,3 +76,7 @@ The final step is to restart and check:
 
     docker exec -t gitlab gitlab-ctl restart
     docker exec -t gitlab gitlab-rake gitlab:check SANITIZE=true
+
+## Other
+
+- [HTML/CSS Gradient Background](knowledge-base/gradient-background)

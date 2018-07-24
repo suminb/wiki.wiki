@@ -77,6 +77,10 @@ The final step is to restart and check:
     docker exec -t gitlab gitlab-ctl restart
     docker exec -t gitlab gitlab-rake gitlab:check SANITIZE=true
 
+## Lock Screen in Mac
+
+http://www.macyourself.com/2013/01/27/how-to-lock-your-mac-screen-with-a-keyboard-shortcut/
+
 ## Other
 
 - [HTML/CSS Gradient Background](knowledge-base-gradient-background)

@@ -6,6 +6,13 @@ Run a shell in an interactive mode.
 
     docker exec -it $(container) /bin/bash
 
+## PostgreSQL
+
+Show timing:
+
+    => \timing
+    Timing is on.
+
 ## Git
 
 Overwrite author/committer name/email for all changesets.

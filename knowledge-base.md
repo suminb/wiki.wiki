@@ -8,10 +8,24 @@ Run a shell in an interactive mode.
 
 ## PostgreSQL
 
-Show timing:
+### Show timing
 
     => \timing
     Timing is on.
+
+### Show tables containing `<keyword>`
+
+```sql
+SELECT * FROM information_schema.tables WHERE column_name LIKE '%<keyword>%'
+```
+
+### Show columns containing `<keyword>`
+
+NOTE: There are a large number of columns.
+
+```sql
+SELECT table_catalog, table_schema, table_name, column_name FROM information_schema.columns WHERE column_name LIKE '%<keyword>%'
+```
 
 ## Git
 

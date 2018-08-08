@@ -102,6 +102,12 @@ The final step is to restart and check:
 
 http://www.macyourself.com/2013/01/27/how-to-lock-your-mac-screen-with-a-keyboard-shortcut/
 
+## Rescuing Display From Resolution Despair
+
+In macOS 10.13, it appears that it remembers resolution settings (including frequency settings) for each combination of screens. It remembers separate sets of settings for a MacBook screen only, for an external screen only, and for both of a MacBook screen and an external screen. One time, I was using an external screen only and set the frequency to 100Hz which is apparently unsupported by the screen. As a consequence, the screen went off and never came back. The built-in MacBook screen came in rescue, but I wanted to keep my MacBook closed when hooked up to the external screen. Luckily, there is a workaround for this issue (essentially resetting all resolution settings):
+
+https://www.cnet.com/news/rescuing-your-display-from-resolution-despair-under-mac-os-x/
+
 ## Other
 
 - [HTML/CSS Gradient Background](knowledge-base-gradient-background)

@@ -100,7 +100,9 @@ The final step is to restart and check:
 
 ## Lock Screen in Mac
 
-http://www.macyourself.com/2013/01/27/how-to-lock-your-mac-screen-with-a-keyboard-shortcut/
+~~http://www.macyourself.com/2013/01/27/how-to-lock-your-mac-screen-with-a-keyboard-shortcut/~~
+
+This is no longer necessary, as `⌃⌘Q` will do the job.
 
 ## Rescuing Display From Resolution Despair
 

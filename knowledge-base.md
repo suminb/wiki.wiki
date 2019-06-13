@@ -1,31 +1,6 @@
 # Knowledge Base
 
-## Docker
-
-Run a shell in an interactive mode.
-
-    docker exec -it $(container) /bin/bash
-
-## PostgreSQL
-
-### Show timing
-
-    => \timing
-    Timing is on.
-
-### Show tables containing `<keyword>`
-
-```sql
-SELECT * FROM information_schema.tables WHERE column_name LIKE '%<keyword>%'
-```
-
-### Show columns containing `<keyword>`
-
-NOTE: There are a large number of columns.
-
-```sql
-SELECT table_catalog, table_schema, table_name, column_name FROM information_schema.columns WHERE column_name LIKE '%<keyword>%'
-```
+Some of the content has been moved to https://wiki.shortbread.io
 
 ## Git
 

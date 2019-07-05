@@ -7,4 +7,3 @@ Table of Contents
 -----------------
 
 - [Knowledge Base](knowledge-base)
-- [Security](security)
